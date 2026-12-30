@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v21.png">
-<link rel="stylesheet" href="css/style-v31.css">
+<link rel="stylesheet" href="css/style-v32.css">
 </head>
 <body>
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
@@ -46,15 +46,19 @@
 <div class="wl-progress" aria-hidden="true"><i id="wlBar"></i></div>
 <div class="wl-progress-label" id="wlLabel">0 of 4 steps done</div>
 <form class="wl-form" id="wl-form" novalidate>
-<h3>Copy comment form</h3>
-<p>Paste your Ink wallet. Your comment appears below, ready to copy.</p>
+<h3>WL + GTD form</h3>
+<p>Submit with signature. GTD needs real Ink Sepolia activity. <span id="wlCount"></span></p>
 <label for="wlWallet">Your Ink wallet address</label>
 <input id="wlWallet" name="wallet" type="text" inputmode="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="0x0000000000000000000000000000000000000000" aria-describedby="wlHelp wlToast">
 <div class="wl-help" id="wlHelp">Public address only. Never paste seed phrase or private key.</div>
+<label for="wlHandle">Your X handle</label>
+<input id="wlHandle" name="xHandle" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@yourhandle">
+<input id="wlWebsite" name="website" type="text" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <label for="wlPreview">Comment to paste on pinned post</label>
 <textarea id="wlPreview" rows="2" readonly placeholder="Your wallet address will appear here"></textarea>
 <div class="wl-actions">
-<button class="primary wl-copy-btn" id="wlCopy" type="submit">Copy comment</button>
+<button class="primary wl-copy-btn" id="wlSubmit" type="button">Submit WL + GTD</button>
+<button class="ghost wl-copy-btn" id="wlCopy" type="submit">Copy comment</button>
 <!-- TODO Yusup: replace X home href with pinned post URL once provided -->
 <a class="ghost" id="wlOpenX" href="https://x.com/home" target="_blank" rel="noopener">Open pinned post on X</a>
 </div>
