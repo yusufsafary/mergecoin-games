@@ -2,13 +2,11 @@
 
 Testnet pack game at https://mergecoin.games
 
-- Hookit top 20 coins become twenty nations.
-- Gallery Pack reveals five nation cards.
-- Merge three matching cards into one City.
-- Connect a wallet on Ink Sepolia, chain ID 763373.
-- Deploy Nation Token once from your wallet.
-- Cards claim instantly with no wallet. NATION balance mints onchain after wallet connect and one Nation Token deploy.
-- Each of 20 nations has a distinct crest, flag colors, and card pattern. Pack tiers: Gallery violet, Nation cyan, Empire gold.
-- City merge can mint a 150 NATION bonus onchain.
-- Points and testnet tokens have no cash value.
+- Registered Hookit ecosystem coins become nations: top 20 Hookit coins plus MergeCoin, one equal registered coin.
+- Rip a pack, reveal five coin cards. Card art uses each coin logo.
+- Claim pays every card coin into per-coin testnet balances. MergeCoin pays only when its own card drops, same as every coin.
+- Merge three matching cards into one City, bonus paid in that coin.
+- Connect a wallet on Ink Sepolia, chain ID 763373, optional for play.
+- Pack tiers: Gallery violet, Nation cyan, Empire gold.
+- Points and testnet coin balances have no cash value. Mainnet version would buy real coins from Hookit pools.
 - MergeCoin Wallet browser extension (Chrome, Brave, Edge, testnet only): https://mergecoin.games/downloads/mergecoin-wallet-extension.zip — unzip, open chrome://extensions, Developer mode, Load unpacked.
