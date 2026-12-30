@@ -5,6 +5,8 @@ Testnet pack game at https://mergecoin.games
 - Hookit top 20 coins become twenty nations.
 - Gallery Pack reveals five nation cards.
 - Merge three matching cards into one City.
-- Claim testnet tokens to game balance.
-- Optional wallet receipt on Ink Sepolia, chain ID 763373.
+- Connect a wallet on Ink Sepolia, chain ID 763373.
+- Deploy Nation Token once from your wallet.
+- Pack claim mints NATION tokens directly to your wallet.
+- City merge can mint a 150 NATION bonus onchain.
 - Points and testnet tokens have no cash value.
