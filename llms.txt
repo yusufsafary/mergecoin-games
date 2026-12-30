@@ -10,3 +10,4 @@ Testnet pack game at https://hookspace.fun
 - Pack tiers: Gallery violet, Nation cyan, Empire gold.
 - Points and testnet coin balances have no cash value. Mainnet version would buy real coins from Hookit pools.
 - Hookspace Wallet browser extension (Chrome, Brave, Edge, testnet only): https://hookspace.fun/downloads/mergecoin-wallet-extension.zip — unzip, open chrome://extensions, Developer mode, Load unpacked.
+- Hookspace Nations NFT whitelist: https://hookspace.fun/wl — follow, like, repost, comment Ink wallet on pinned post on X.
