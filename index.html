@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v21.png">
-<link rel="stylesheet" href="css/style-v32.css">
+<link rel="stylesheet" href="css/style-v33.css">
 </head>
 <body>
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
@@ -190,6 +190,46 @@
       <p class="wallet-ext-note">Testnet only. Chrome, Brave, and Edge. Not yet on Chrome Web Store. Never share your private key backup.</p>
     </div>
   </section>
+
+  <section class="section" id="feedback">
+    <div class="section-head">
+      <p class="eyebrow">Testnet feedback</p>
+      <h2>Tell us how it feels</h2>
+      <p>Rating and message go straight to Hookspace team. Wallet optional.</p>
+    </div>
+    <form class="feedback-panel" id="feedbackForm" novalidate>
+      <h3>Rate your testnet run</h3>
+      <p>Bug, idea, gameplay note, or praise. Specific beats polite.</p>
+      <span class="fb-label" id="fbRatingLabel">Rating</span>
+      <div class="fb-stars" role="radiogroup" aria-labelledby="fbRatingLabel">
+        <button class="fb-star" type="button" data-rating="1" role="radio" aria-checked="false" aria-label="1 star">★</button>
+        <button class="fb-star" type="button" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars">★</button>
+        <button class="fb-star" type="button" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars">★</button>
+        <button class="fb-star" type="button" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars">★</button>
+        <button class="fb-star" type="button" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars">★</button>
+      </div>
+      <span class="fb-label">Category</span>
+      <div class="fb-cats">
+        <button class="fb-cat" type="button" data-category="bug">Bug</button>
+        <button class="fb-cat" type="button" data-category="idea">Idea</button>
+        <button class="fb-cat on" type="button" data-category="gameplay">Gameplay</button>
+        <button class="fb-cat" type="button" data-category="praise">Praise</button>
+        <button class="fb-cat" type="button" data-category="other">Other</button>
+      </div>
+      <label class="fb-label" for="fbMessage">Message</label>
+      <textarea id="fbMessage" maxlength="1000" placeholder="What worked, what broke, what should change?" required></textarea>
+      <div class="fb-meta"><span>10 to 1000 characters</span><span id="fbCount">0 / 1000</span></div>
+      <label class="fb-label" for="fbWallet">Ink wallet (optional)</label>
+      <div class="fb-row">
+        <input type="text" id="fbWallet" placeholder="0x… leave empty to send anonymously" autocomplete="off" spellcheck="false">
+        <button class="ghost" type="button" id="fbUseWallet">Use connected wallet</button>
+      </div>
+      <div class="fb-meta"><span>With wallet, a sign message proves ownership. No transaction, no funds move.</span></div>
+      <input class="fb-honey" type="text" id="fbWebsite" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="primary fb-submit" type="submit" id="fbSubmit">Send feedback</button>
+      <p class="fb-status" id="fbStatus" role="status" aria-live="polite"></p>
+    </form>
+  </section>
 </main>
 
 <footer>
@@ -198,7 +238,7 @@
     <div><strong>hookspace</strong><span>Rip · Merge · Conquer</span></div>
   </div>
   <nav aria-label="Footer">
-    <a href="dashboard">Dashboard</a><a href="about">About</a><a href="terms">Terms</a><a href="privacy">Privacy</a><a href="disclaimer">Disclaimer</a>
+    <a href="#feedback">Feedback</a><a href="dashboard">Dashboard</a><a href="about">About</a><a href="terms">Terms</a><a href="privacy">Privacy</a><a href="disclaimer">Disclaimer</a>
   </nav>
   <p>Fan-made testnet game. Coin names belong to respective projects. Nothing here is financial advice.</p>
 </footer>
@@ -209,6 +249,6 @@
   <a href="#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
   <a href="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>Profile</a>
 </nav>
-<script src="js/hookspace-register-v1.js"></script><script src="js/app-v18.js"></script>
+<script src="js/hookspace-register-v1.js"></script><script src="js/app-v18.js"></script><script src="js/feedback-v1.js"></script>
 </body>
 </html>
