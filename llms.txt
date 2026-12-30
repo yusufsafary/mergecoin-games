@@ -10,3 +10,4 @@ Testnet pack game at https://mergecoin.games
 - Pack claim mints NATION tokens directly to your wallet.
 - City merge can mint a 150 NATION bonus onchain.
 - Points and testnet tokens have no cash value.
+- MergeCoin Wallet browser extension (Chrome, Brave, Edge, testnet only): https://mergecoin.games/downloads/mergecoin-wallet-extension.zip — unzip, open chrome://extensions, Developer mode, Load unpacked.
