@@ -7,14 +7,14 @@
 <meta name="description" content="Open Gallery Packs, collect nation cards from Hookit top 20 coins, merge duplicates, and claim testnet tokens on Ink Sepolia.">
 <meta property="og:title" content="MergeCoin Nations">
 <meta property="og:description" content="Rip a pack. Merge a nation. Conquer Ink.">
-<meta property="og:image" content="https://mergecoin.games/img/gallery-pack.png">
-<link rel="icon" href="img/logo-collage-3d.png">
-<link rel="stylesheet" href="css/style-v1.css">
+<meta property="og:image" content="https://mergecoin.games/img/logo-m-tile-a-v2.png">
+<link rel="icon" href="img/logo-m-tile-a-512-v2.png">
+<link rel="stylesheet" href="css/style-v2.css">
 </head>
 <body>
 <header class="topbar">
   <a class="brand" href="./" aria-label="MergeCoin Nations home">
-    <img src="img/logo-collage-3d.png" width="44" height="44" alt="">
+    <img src="img/logo-m-tile-a-512-v2.png" width="44" height="44" alt="">
     <span>MergeCoin<em>Nations</em></span>
   </a>
   <div class="top-actions">
@@ -28,10 +28,26 @@
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot"></span> Ink Sepolia testnet · Hookit top 20</p>
       <h1>Rip a pack.<br>Merge a nation.<br><span>Conquer Ink.</span></h1>
-      <p class="lede">Twenty leading Hookit coins become twenty nations. Open a Gallery Pack, reveal five nation cards, merge duplicates into cities, and claim testnet tokens.</p>
+      <p class="lede">Twenty leading Hookit coins become twenty nations. Open a pack, reveal five cards, merge duplicates, and mint NATION tokens on Ink Sepolia.</p>
       <div class="hero-cta">
-        <a class="primary" href="#packs">Open a pack</a>
+        <a class="primary" href="#packs">Play now</a>
         <a class="ghost" href="#nations">View nations</a>
+      </div>
+
+      <div class="wallet-panel" aria-label="Ink Sepolia wallet status">
+        <div class="wallet-row"><span class="live-dot"></span><strong id="chainStatus">Checking Ink Sepolia…</strong><span id="blockStatus"></span></div>
+        <div class="wallet-grid">
+          <div><span>Wallet</span><strong id="walletStatus">Not connected</strong></div>
+          <div><span>Test ETH</span><strong id="ethBalance">—</strong></div>
+          <div><span>Nation Token</span><strong id="contractStatus">Not deployed</strong></div>
+        </div>
+        <div class="wallet-actions">
+          <button class="ghost dark" id="dailyBtn" type="button">+500 daily points</button>
+          <button class="ghost" id="deployBtn" type="button">Deploy Nation Token</button>
+          <button class="ghost" id="addTokenBtn" type="button" disabled>Add NATION to wallet</button>
+          <a class="ghost" href="https://www.alchemy.com/faucets/ink-sepolia" target="_blank" rel="noopener">Free test ETH</a>
+        </div>
+        <p class="wallet-note" id="walletNote">One deploy per player. Every claim after deploy mints NATION straight to your wallet.</p>
       </div>
       <div class="stats">
         <div><strong>20</strong><span>nations</span></div>
@@ -40,8 +56,8 @@
       </div>
     </div>
     <figure class="hero-art">
-      <img src="img/gallery-pack.png" alt="MergeCoin Gallery Pack with Collage mark">
-      <figcaption>Gallery Pack · Collage × Ink</figcaption>
+      <img src="img/gallery-pack.png" alt="MergeCoin Gallery Pack"><img class="hero-logo-badge" src="img/logo-m-tile-a-512-v2.png" width="92" height="92" alt="MergeCoin Nations logo">
+      <figcaption>Gallery Pack · MergeCoin Nations</figcaption>
     </figure>
   </section>
 
@@ -49,7 +65,7 @@
     <div class="section-head">
       <p class="eyebrow">Packs</p>
       <h2>Choose your pack</h2>
-      <p>Testnet points only. No real money, no mainnet tokens.</p>
+      <p>Free points open packs. Wallet claim mints real NATION tokens on Ink Sepolia testnet.</p>
     </div>
     <div class="pack-grid" id="packGrid"></div>
   </section>
@@ -58,7 +74,7 @@
     <div class="section-head">
       <p class="eyebrow">Pack reveal</p>
       <h2 id="revealTitle">Your nation cards</h2>
-      <p id="revealMeta">Tap each card to reveal.</p>
+      <p id="revealMeta">Tap cards or reveal all five at once.</p><button class="ghost reveal-all" id="revealAllBtn" type="button">Reveal all</button>
     </div>
     <div class="reveal-grid" id="revealGrid"></div>
     <div class="claim-bar">
@@ -78,7 +94,7 @@
       <p>Merge three matching cards into one City. Cities add power and points.</p>
     </div>
     <div class="wallet-summary">
-      <div><span>Token balance</span><strong id="tokenBalance">0</strong></div>
+      <div><span>NATION balance</span><strong id="tokenBalance">0</strong></div>
       <div><span>Cards owned</span><strong id="cardsOwned">0</strong></div>
       <div><span>Cities</span><strong id="citiesOwned">0</strong></div>
       <div><span>Empire power</span><strong id="empirePower">0</strong></div>
@@ -104,12 +120,12 @@
     <div class="steps">
       <article><span>01</span><h3>Open</h3><p>Pick a pack and reveal five nation cards.</p></article>
       <article><span>02</span><h3>Merge</h3><p>Three matching cards become one City with extra power.</p></article>
-      <article><span>03</span><h3>Claim</h3><p>Claim testnet tokens to your game balance. Connect a wallet to record a claim receipt on Ink Sepolia.</p></article>
+      <article><span>03</span><h3>Claim</h3><p>Connect a wallet, deploy Nation Token once, then mint each pack reward directly to your wallet.</p></article>
     </div>
     <div class="faucet">
       <div>
         <h3>Need Ink Sepolia ETH?</h3>
-        <p>Gas is only needed for an onchain claim receipt. Game play stays free with testnet points.</p>
+        <p>Test ETH pays gas for deploy, mint, and merge transactions. Pack play stays free with points.</p>
       </div>
       <a class="ghost dark" href="https://faucet.quicknode.com/ink/sepolia" target="_blank" rel="noopener">Get test ETH</a>
     </div>
@@ -118,14 +134,14 @@
 
 <footer>
   <div class="footer-brand">
-    <img src="img/logo-collage-3d.png" width="40" height="40" alt="">
-    <div><strong>MergeCoin Nations</strong><span>Collage × Ink · Testnet season</span></div>
+    <img src="img/logo-m-tile-a-512-v2.png" width="40" height="40" alt="">
+    <div><strong>MergeCoin Nations</strong><span>Rip · Merge · Conquer</span></div>
   </div>
   <nav aria-label="Footer">
     <a href="about">About</a><a href="terms">Terms</a><a href="privacy">Privacy</a><a href="disclaimer">Disclaimer</a>
   </nav>
   <p>Fan-made testnet game. Coin names belong to respective projects. Nothing here is financial advice.</p>
 </footer>
-<script src="js/app-v1.js"></script>
+<script src="js/app-v2.js"></script>
 </body>
 </html>
