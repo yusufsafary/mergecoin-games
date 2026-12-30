@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v21.png">
-<link rel="stylesheet" href="css/style-v28.css">
+<link rel="stylesheet" href="css/style-v29.css">
 </head>
 <body>
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
@@ -26,6 +26,7 @@
 <p class="eyebrow">Hookspace Nations NFT</p>
 <h1>Join WL.<br><span>Claim a nation.</span></h1>
 <p class="lede">Whitelist entry happens on X. Complete four steps on pinned post, then comment your Ink wallet address.</p>
+<a class="primary wl-hero-cta" href="#wl-form">Fill wallet form</a>
 </div>
 <div class="wl-nfts" aria-label="Hookspace Nations NFT preview">
 <figure class="wl-nft"><video src="media/nft-aurion-v24.mp4" poster="img/nft-aurion-v24.webp" width="720" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Aurion 3D nation emblem"></video><strong>Aurion</strong><span>Legendary</span></figure>
@@ -44,16 +45,21 @@
 </ol>
 <div class="wl-progress" aria-hidden="true"><i id="wlBar"></i></div>
 <div class="wl-progress-label" id="wlLabel">0 of 4 steps done</div>
-<div class="wl-wallet">
+<form class="wl-form" id="wl-form" novalidate>
+<h3>Copy comment form</h3>
+<p>Paste your Ink wallet. Your comment appears below, ready to copy.</p>
 <label for="wlWallet">Your Ink wallet address</label>
-<input id="wlWallet" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="0x...">
-</div>
+<input id="wlWallet" name="wallet" type="text" inputmode="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="0x0000000000000000000000000000000000000000" aria-describedby="wlHelp wlToast">
+<div class="wl-help" id="wlHelp">Public address only. Never paste seed phrase or private key.</div>
+<label for="wlPreview">Comment to paste on pinned post</label>
+<textarea id="wlPreview" rows="2" readonly placeholder="Your wallet address will appear here"></textarea>
 <div class="wl-actions">
+<button class="primary wl-copy-btn" id="wlCopy" type="submit">Copy comment</button>
 <!-- TODO Yusup: replace X home href with pinned post URL once provided -->
-<a class="primary" id="wlOpenX" href="https://x.com/home" target="_blank" rel="noopener">Open pinned post on X</a>
-<button class="ghost" id="wlCopy" type="button">Copy comment</button>
+<a class="ghost" id="wlOpenX" href="https://x.com/home" target="_blank" rel="noopener">Open pinned post on X</a>
 </div>
 <div class="wl-toast" id="wlToast" role="status" aria-live="polite"></div>
+</form>
 <p class="wl-note">Never share seed phrase or private key. WL only needs a public Ink wallet address in pinned post comments.</p>
 </section>
 </main>
@@ -74,14 +80,27 @@ var checks=[].slice.call(document.querySelectorAll('.wl-check'));
 var bar=document.getElementById('wlBar'),label=document.getElementById('wlLabel');
 function sync(){var n=checks.filter(function(c){return c.checked}).length;bar.style.width=(n*25)+'%';label.textContent=n+' of 4 steps done'+(n===4?' — ready. Comment your wallet on pinned post.':'');}
 checks.forEach(function(c){c.addEventListener('change',sync)});sync();
-document.getElementById('wlCopy').addEventListener('click',function(){
- var w=document.getElementById('wlWallet').value.trim();
- var toast=document.getElementById('wlToast');
- if(!/^0x[0-9a-fA-F]{40}$/.test(w)){toast.textContent='Paste a valid Ink wallet address first.';return;}
- var text=w;
+var wallet=document.getElementById('wlWallet'),preview=document.getElementById('wlPreview'),toast=document.getElementById('wlToast'),form=document.getElementById('wl-form');
+function valid(w){return /^0x[0-9a-fA-F]{40}$/.test(w);}
+function update(){
+ var w=wallet.value.trim();
+ preview.value=valid(w)?w:'';
+ wallet.classList.toggle('is-valid',valid(w));
+ wallet.classList.toggle('is-invalid',w.length>0&&!valid(w));
+ if(valid(w))toast.textContent='Ready. Tap Copy comment, then paste under pinned post.';
+ else if(w.length>0)toast.textContent='Wallet must start 0x and have 42 characters.';
+ else toast.textContent='';
+}
+wallet.addEventListener('input',update);update();
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ var w=wallet.value.trim();
+ if(!valid(w)){toast.textContent='Paste a valid Ink wallet address first.';wallet.focus();return;}
+ preview.value=w;
  function done(){toast.textContent='Comment copied. Paste it under pinned post.';}
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){toast.textContent=text;});}
- else{toast.textContent=text;}
+ function fallback(){preview.focus();preview.select();try{document.execCommand('copy');done();}catch(err){toast.textContent='Select comment text above and copy manually.';}}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(w).then(done,fallback);}
+ else fallback();
 });
 })();
 </script>
