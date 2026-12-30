@@ -8,3 +8,4 @@ Hookspace Nations NFT WL: https://hookspace.fun/wl: follow, like, repost, commen
 
 GTD registry: connect wallet and sign message on hookspace.fun. WL submit at https://hookspace.fun/wl . GTD eligibility requires real Ink Sepolia activity. Registry API counts: https://hookspace-api.houseartbase.workers.dev/state
 - Testnet feedback form (rating + message, wallet optional): https://hookspace.fun/#feedback
+- Hookspace roadmap: https://hookspace.fun/roadmap: testnet live, mainnet migration, $HKS token launch on Hookit 31 Dec 2026 14:00 UTC, snapshot $HKS holders + GTD + WL, Nations NFT mint on OpenSea 31 Dec 2026 16:00 UTC, collaborations and partnerships.
