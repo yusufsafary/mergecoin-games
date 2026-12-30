@@ -13,9 +13,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://mergecoin.games/img/og-v14.png">
 <link rel="icon" href="img/logo-m-tile-a-512-v2.png">
-<link rel="stylesheet" href="css/style-v16.css">
+<link rel="stylesheet" href="css/style-v17.css">
 </head>
-<body>
+<body class="dash-page">
 <header class="topbar">
   <a class="brand" href="./" aria-label="MergeCoin Nations home">
     <img src="img/logo-m-tile-a-512-v2.png" width="44" height="44" alt="">
@@ -27,69 +27,95 @@
   </div>
 </header>
 
-<main>
+<main class="dash-main">
   <section class="dash-hero">
-    <p class="eyebrow">Player dashboard · Season 01</p>
-    <div class="dash-profile">
-      <img class="dash-avatar" src="img/logo-m-tile-a-512-v2.png" width="64" height="64" alt="">
-      <div>
-        <h1 id="playerTitle">Nation builder</h1>
-        <p id="playerWallet">No wallet connected · progress saved on this device</p>
+    <div class="dash-hero-copy">
+      <p class="dash-season"><span class="dash-live-dot"></span>Season 01 · Profile</p>
+      <div class="dash-profile">
+        <div class="dash-avatar-wrap">
+          <img class="dash-avatar" src="img/logo-m-tile-a-512-v2.png" width="84" height="84" alt="">
+          <span class="dash-avatar-level" id="avatarLevel">LV 1</span>
+        </div>
+        <div class="dash-profile-text">
+          <h1 id="playerTitle">Nation builder</h1>
+          <p class="dash-wallet" id="playerWallet">No wallet connected · progress saved on this device</p>
+          <div class="dash-hero-chips">
+            <span class="dash-chip gold">⚡ <b id="heroPower">0</b> empire power</span>
+            <span class="dash-chip" id="heroNations">0 / 21 nations</span>
+          </div>
+        </div>
+      </div>
+      <div class="dash-level">
+        <div class="dash-level-row"><span id="levelLabel">Level 1</span><span id="levelNext">Next level at 120 empire power</span></div>
+        <div class="dash-bar"><i id="levelBar" style="width:0%"></i></div>
+      </div>
+      <div class="dash-actions">
+        <a class="dash-cta primary" href="./#packs">▶ Rip a pack</a>
+        <button class="dash-cta ghost" id="dailyBtn" type="button">+500 daily points</button>
       </div>
     </div>
-    <div class="dash-level">
-      <div class="dash-level-row"><span id="levelLabel">Level 1</span><span id="levelNext">Next level at 120 empire power</span></div>
-      <div class="dash-bar"><i id="levelBar" style="width:0%"></i></div>
-    </div>
-    <div class="dash-actions">
-      <a class="primary" href="./#packs">▶ Rip a pack</a>
-      <button class="ghost" id="dailyBtn" type="button">+500 daily points</button>
+    <div class="dash-hero-art" aria-hidden="true">
+      <img class="dash-art-pack" src="img/pack-gallery-v14.webp" width="900" height="1350" alt="">
+      <img class="dash-art-card" src="img/card-back-hookit-v14.webp" width="900" height="1260" alt="">
+      <span class="dash-art-chip">5 coin cards / pack</span>
     </div>
   </section>
 
-  <section class="section">
-    <div class="dash-grid">
-      <div class="dash-stat"><span>Points</span><strong id="statPoints">0</strong></div>
-      <div class="dash-stat"><span>Coins claimed</span><strong id="statCoins">0</strong></div>
-      <div class="dash-stat"><span>Cards owned</span><strong id="statCards">0</strong></div>
-      <div class="dash-stat"><span>Cities built</span><strong id="statCities">0</strong></div>
-      <div class="dash-stat"><span>Empire power</span><strong id="statPower">0</strong></div>
-      <div class="dash-stat"><span>Packs ripped</span><strong id="statPacks">0</strong></div>
-      <div class="dash-stat"><span>Nations found</span><strong id="statNations">0 / 21</strong></div>
-      <div class="dash-stat"><span>Test ETH</span><strong id="statEth">—</strong></div>
-    </div>
+  <section class="dash-stats" aria-label="Player statistics">
+    <div class="dash-stat tint-lime"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span><div><span class="dash-stat-label">Points</span><strong id="statPoints">0</strong><small>pack funds</small></div></div>
+    <div class="dash-stat tint-gold"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.6" fill="currentColor" stroke="none"/></svg></span><div><span class="dash-stat-label">Coins</span><strong id="statCoins">0</strong><small>registered</small></div></div>
+    <div class="dash-stat tint-violet"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16"/></svg></span><div><span class="dash-stat-label">Cards</span><strong id="statCards">0</strong><small>collection</small></div></div>
+    <div class="dash-stat tint-cyan"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6.5 9.5V20h11V9.5"/></svg></span><div><span class="dash-stat-label">Cities</span><strong id="statCities">0</strong><small>merge ×3</small></div></div>
+    <div class="dash-stat tint-gold"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4.5 13.5H11L9.8 22 19 10h-6.5z"/></svg></span><div><span class="dash-stat-label">Power</span><strong id="statPower">0</strong><small>level driver</small></div></div>
+    <div class="dash-stat tint-violet"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.2 18H7.2L6 3z"/><path d="M6 8h12"/></svg></span><div><span class="dash-stat-label">Packs</span><strong id="statPacks">0</strong><small>season</small></div></div>
+    <div class="dash-stat tint-lime"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8S14.4 18.3 12 20.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></span><div><span class="dash-stat-label">Nations</span><strong id="statNations">0 / 21</strong><small>registry</small></div></div>
+    <div class="dash-stat tint-cyan"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l6.5 9.2L12 15 5.5 11.2zM12 17.2l6.5-3.8L12 22l-6.5-8.6z" opacity=".92"/></svg></span><div><span class="dash-stat-label">Test ETH</span><strong id="statEth">—</strong><small>Ink Sepolia</small></div></div>
+  </section>
 
-    <div class="dash-two">
+  <div class="dash-two">
+    <article class="dash-panel">
+      <header class="dash-panel-head">
+        <div><p class="dash-kicker">Inventory</p><h2>Coin balances</h2></div>
+        <span class="dash-panel-pill" id="coinTotal">0 coins</span>
+      </header>
+      <p class="dash-panel-sub">Every card pays its own registered Hookit coin. MergeCoin pays only when its own card drops.</p>
+      <div id="coinBalances"></div>
+      <p class="dash-empty" id="coinEmpty" hidden><img src="img/pack-nation-v14.webp" width="900" height="1350" alt=""><b>No coins yet</b><span>Rip a pack and claim your first coin cards.</span><a href="./#packs">Open packs →</a></p>
+    </article>
+
+    <div class="dash-stack">
       <article class="dash-panel">
-        <h2>Coin balances</h2>
-        <p>Every card pays its own registered Hookit coin. MergeCoin pays only when its own card drops.</p>
-        <div id="coinBalances"></div>
-        <p class="dash-empty" id="coinEmpty" hidden>No coins yet. Rip a pack and claim your first coin cards.</p>
+        <header class="dash-panel-head">
+          <div><p class="dash-kicker">Atlas</p><h2>Collection progress</h2></div>
+          <span class="dash-panel-pill" id="foundPill">0 / 21 found</span>
+        </header>
+        <div class="dash-collection-top">
+          <div class="progress-ring" id="progressRing"><b id="progressText">0%</b></div>
+          <p class="dash-panel-sub">Find all 21 registered nations. Gold rings mark nations already in your collection. Grey slots still wait for a first pull.</p>
+        </div>
+        <div class="nation-progress" id="nationProgress"></div>
       </article>
 
-      <div>
-        <article class="dash-panel">
-          <h2>Collection progress</h2>
-          <p>Find all 21 registered nations. Gold rings mark nations already in your collection.</p>
-          <div class="progress-ring" id="progressRing"><b id="progressText">0%</b></div>
-          <div class="nation-progress" id="nationProgress"></div>
-        </article>
-
-        <article class="dash-panel">
-          <h2>Daily quests</h2>
-          <p>Finish quests, stack points, rip more packs.</p>
-          <div class="quests" id="questList"></div>
-        </article>
-      </div>
+      <article class="dash-panel">
+        <header class="dash-panel-head">
+          <div><p class="dash-kicker">Missions</p><h2>Daily quests</h2></div>
+          <span class="dash-panel-pill gold">+500 pts daily</span>
+        </header>
+        <p class="dash-panel-sub">Finish quests, stack points, rip more packs.</p>
+        <div class="quests" id="questList"></div>
+      </article>
     </div>
+  </div>
 
-    <article class="dash-panel">
-      <h2>Recent activity</h2>
-      <p>Pack rips, coin claims, city merges, and daily points on this device.</p>
-      <div id="historyList"></div>
-      <p class="dash-empty" id="historyEmpty" hidden>No activity yet. Your first pack rip will appear here.</p>
-    </article>
-  </section>
+  <article class="dash-panel dash-activity">
+    <header class="dash-panel-head">
+      <div><p class="dash-kicker">Log</p><h2>Recent activity</h2></div>
+      <span class="dash-panel-pill" id="historyCount">0 entries</span>
+    </header>
+    <p class="dash-panel-sub">Pack rips, coin claims, city merges, and daily points on this device.</p>
+    <div id="historyList"></div>
+    <p class="dash-empty" id="historyEmpty" hidden><b>No activity yet</b><span>Your first pack rip will appear here.</span><a href="./#packs">Rip a pack →</a></p>
+  </article>
 </main>
 
 <footer>
@@ -109,6 +135,6 @@
   <a href="./#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
   <a href="dashboard" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>Profile</a>
 </nav>
-<script src="js/dashboard-v1.js"></script>
+<script src="js/dashboard-v2.js"></script>
 </body>
 </html>
