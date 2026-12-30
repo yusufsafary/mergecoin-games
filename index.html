@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MergeCoin Nations | Rip a Pack. Merge a Nation.</title>
-<meta name="description" content="Open Gallery Packs, collect nation cards from Hookit top 20 coins, merge duplicates, and claim testnet tokens on Ink Sepolia.">
+<meta name="description" content="Open Gallery Packs, rip packs, pull registered Hookit ecosystem coins, merge duplicates, and claim each coin on Ink testnet.">
 <meta property="og:title" content="MergeCoin Nations">
 <meta property="og:description" content="Rip a pack. Merge a nation. Conquer Ink.">
 <meta property="og:image" content="https://mergecoin.games/img/og-v10.png">
@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://mergecoin.games/img/og-v10.png">
 <link rel="icon" href="img/logo-m-tile-a-512-v2.png">
-<link rel="stylesheet" href="css/style-v11.css">
+<link rel="stylesheet" href="css/style-v12.css">
 </head>
 <body>
 <header class="topbar">
@@ -32,7 +32,7 @@
     <div class="hero-copy">
       <p class="season-badge"><i></i> Season 01 · Ink Sepolia testnet</p>
       <h1>Rip a pack.<br>Merge a nation.<br><span>Conquer Ink.</span></h1>
-      <p class="lede">Twenty leading Hookit coins become twenty nations. Open a pack, reveal five cards, merge duplicates, and mint NATION tokens on Ink Sepolia.</p>
+      <p class="lede">Registered Hookit ecosystem coins become nations. Rip a pack, pull five coin cards, claim every coin, merge duplicates into Cities. MergeCoin sits equal with every other coin.</p>
       <div class="hero-cta">
         <a class="primary" href="#packs">▶ Play now</a>
         <a class="ghost" href="#nations">View nations</a>
@@ -44,7 +44,7 @@
         <div><strong>×3</strong><span>merge = City</span></div>
       </div>
     </div>
-    <figure class="hero-art"><span class="float-chip chip-a">5 cards</span><span class="float-chip chip-b">Merge ×3 = City</span><span class="float-chip chip-c">Mint NATION onchain</span>
+    <figure class="hero-art"><span class="float-chip chip-a">5 cards</span><span class="float-chip chip-b">Merge ×3 = City</span><span class="float-chip chip-c">Claim real coin cards</span>
       <img class="hero-pack-real" src="img/pack-cutout-v10.webp" width="671" height="1003" alt="Realistic sealed MergeCoin Nations foil pack"><img class="hero-card-real" src="img/card-back-cutout-v10.webp" width="740" height="958" alt="Realistic holographic MergeCoin Nations card back">
       <figcaption>Sealed foil pack · Holographic nation cards</figcaption>
     </figure>
@@ -53,15 +53,14 @@
         <div class="wallet-grid">
           <div><span>Wallet</span><strong id="walletStatus">Not connected</strong></div>
           <div><span>Test ETH</span><strong id="ethBalance">—</strong></div>
-          <div><span>Nation Token</span><strong id="contractStatus">Not deployed</strong></div>
+          <div><span>Coin balances</span><strong id="contractStatus">0 coins</strong></div>
         </div>
         <div class="wallet-actions">
           <button class="ghost dark" id="dailyBtn" type="button">+500 daily points</button>
-          <button class="ghost" id="deployBtn" type="button">Deploy Nation Token</button>
-          <button class="ghost" id="addTokenBtn" type="button" disabled>Add NATION to wallet</button>
+          <a class="ghost" href="#nations">Registered coins</a>
           <a class="ghost" href="https://www.alchemy.com/faucets/ink-sepolia" target="_blank" rel="noopener">Free test ETH</a>
         </div>
-        <p class="wallet-note" id="walletNote">Cards claim instantly. NATION mints onchain when you connect a wallet and deploy Nation Token once.</p>
+        <p class="wallet-note" id="walletNote">Every card pays its own coin. Testnet balances mirror registered Hookit coins; MergeCoin is one registered coin among equals.</p>
       </div>
   </section>
 
@@ -75,7 +74,7 @@
     <div class="section-head">
       <p class="eyebrow">Packs</p>
       <h2>Choose your pack</h2>
-      <p>Free points open packs. Claim cards instantly, mint NATION on Ink Sepolia when ready.</p>
+      <p>Free points open packs. Every card claims its own registered Hookit coin.</p>
     </div>
     <div class="pack-grid" id="packGrid"></div>
   </section>
@@ -92,7 +91,7 @@
         <strong id="claimTotal">0 testnet tokens</strong>
         <span id="claimHint">Reveal every card, then claim.</span>
       </div>
-      <div class="claim-actions"><button class="ghost" id="mintBtn" type="button" hidden>Mint onchain</button><button class="primary" id="claimBtn" type="button" disabled>Claim cards + NATION</button></div>
+      <div class="claim-actions"><button class="primary" id="claimBtn" type="button" disabled>Claim coins</button></div>
     </div>
     <p class="tx-note" id="txNote" role="status"></p>
   </section>
@@ -104,7 +103,7 @@
       <p>Merge three matching cards into one City. Cities add power and points.</p>
     </div>
     <div class="wallet-summary">
-      <div><span>NATION balance</span><strong id="tokenBalance">0</strong></div>
+      <div><span>Coins claimed</span><strong id="tokenBalance">0</strong></div>
       <div><span>Cards owned</span><strong id="cardsOwned">0</strong></div>
       <div><span>Cities</span><strong id="citiesOwned">0</strong></div>
       <div><span>Empire power</span><strong id="empirePower">0</strong></div>
@@ -118,10 +117,10 @@
     <div class="section-head">
       <p class="eyebrow">Season board</p>
       <h2>Twenty nations, one map</h2>
-      <p>Rank and FDV snapshot from Hookit, 30 Dec 2026 02:36 UTC. Power follows rank.</p>
+      <p>Top 20 Hookit coins plus MergeCoin, equal registered coin. Rank and FDV snapshot from Hookit, 30 Dec 2026 04:14 UTC.</p>
     </div>
     <div class="nation-tools" role="group" aria-label="Filter nations">
-      <button class="filter-chip active" type="button" data-filter="all">All 20</button>
+      <button class="filter-chip active" type="button" data-filter="all">All 21</button>
       <button class="filter-chip" type="button" data-filter="Legendary">Legendary</button>
       <button class="filter-chip" type="button" data-filter="Epic">Epic</button>
       <button class="filter-chip" type="button" data-filter="Rare">Rare</button>
@@ -137,14 +136,14 @@
       <h2>Simple as a pack rip</h2>
     </div>
     <div class="steps">
-      <article><span>01</span><h3>Open</h3><p>Pick a pack and reveal five nation cards.</p></article>
+      <article><span>01</span><h3>Rip</h3><p>Pick a pack and reveal five registered coin cards.</p></article>
       <article><span>02</span><h3>Merge</h3><p>Three matching cards become one City with extra power.</p></article>
-      <article><span>03</span><h3>Claim</h3><p>Claim cards instantly, no wallet needed. Connect later and mint your NATION balance on Ink Sepolia.</p></article>
+      <article><span>03</span><h3>Claim</h3><p>Claim each coin into your balances. MergeCoin pays only when its own card drops, same as every coin.</p></article>
     </div>
     <div class="faucet">
       <div>
         <h3>Need Ink Sepolia ETH?</h3>
-        <p>Test ETH pays gas for deploy, mint, and merge transactions. Pack play stays free with points.</p>
+        <p>Test ETH keeps your wallet ready on Ink Sepolia. Pack play stays free with points.</p>
       </div>
       <a class="ghost dark" href="https://faucet.quicknode.com/ink/sepolia" target="_blank" rel="noopener">Get test ETH</a>
     </div>
@@ -185,6 +184,6 @@
   <a href="#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
   <a href="#collection" data-nav="cities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>Cities</a>
 </nav>
-<script src="js/app-v10.js"></script>
+<script src="js/app-v11.js"></script>
 </body>
 </html>
