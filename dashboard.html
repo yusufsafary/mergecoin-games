@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Player Dashboard | MergeCoin Nations</title>
+<meta name="description" content="Your MergeCoin Nations player dashboard: level, points, coin balances, cards, cities, quests, and activity.">
+<meta property="og:title" content="MergeCoin Nations Player Dashboard">
+<meta property="og:description" content="Level, points, coin balances, cards, cities, and quests in one place.">
+<meta property="og:image" content="https://mergecoin.games/img/og-v14.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mergecoin.games/img/og-v14.png">
+<link rel="icon" href="img/logo-m-tile-a-512-v2.png">
+<link rel="stylesheet" href="css/style-v16.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="MergeCoin Nations home">
+    <img src="img/logo-m-tile-a-512-v2.png" width="44" height="44" alt="">
+    <span>MergeCoin<em>Nations</em></span>
+  </a>
+  <div class="top-actions">
+    <span class="level-badge" id="levelBadge">LV 1</span><span class="points" id="pointsBadge">1,000 pts</span>
+    <button class="connect" id="connectBtn" type="button">Connect</button>
+  </div>
+</header>
+
+<main>
+  <section class="dash-hero">
+    <p class="eyebrow">Player dashboard · Season 01</p>
+    <div class="dash-profile">
+      <img class="dash-avatar" src="img/logo-m-tile-a-512-v2.png" width="64" height="64" alt="">
+      <div>
+        <h1 id="playerTitle">Nation builder</h1>
+        <p id="playerWallet">No wallet connected · progress saved on this device</p>
+      </div>
+    </div>
+    <div class="dash-level">
+      <div class="dash-level-row"><span id="levelLabel">Level 1</span><span id="levelNext">Next level at 120 empire power</span></div>
+      <div class="dash-bar"><i id="levelBar" style="width:0%"></i></div>
+    </div>
+    <div class="dash-actions">
+      <a class="primary" href="./#packs">▶ Rip a pack</a>
+      <button class="ghost" id="dailyBtn" type="button">+500 daily points</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="dash-grid">
+      <div class="dash-stat"><span>Points</span><strong id="statPoints">0</strong></div>
+      <div class="dash-stat"><span>Coins claimed</span><strong id="statCoins">0</strong></div>
+      <div class="dash-stat"><span>Cards owned</span><strong id="statCards">0</strong></div>
+      <div class="dash-stat"><span>Cities built</span><strong id="statCities">0</strong></div>
+      <div class="dash-stat"><span>Empire power</span><strong id="statPower">0</strong></div>
+      <div class="dash-stat"><span>Packs ripped</span><strong id="statPacks">0</strong></div>
+      <div class="dash-stat"><span>Nations found</span><strong id="statNations">0 / 21</strong></div>
+      <div class="dash-stat"><span>Test ETH</span><strong id="statEth">—</strong></div>
+    </div>
+
+    <div class="dash-two">
+      <article class="dash-panel">
+        <h2>Coin balances</h2>
+        <p>Every card pays its own registered Hookit coin. MergeCoin pays only when its own card drops.</p>
+        <div id="coinBalances"></div>
+        <p class="dash-empty" id="coinEmpty" hidden>No coins yet. Rip a pack and claim your first coin cards.</p>
+      </article>
+
+      <div>
+        <article class="dash-panel">
+          <h2>Collection progress</h2>
+          <p>Find all 21 registered nations. Gold rings mark nations already in your collection.</p>
+          <div class="progress-ring" id="progressRing"><b id="progressText">0%</b></div>
+          <div class="nation-progress" id="nationProgress"></div>
+        </article>
+
+        <article class="dash-panel">
+          <h2>Daily quests</h2>
+          <p>Finish quests, stack points, rip more packs.</p>
+          <div class="quests" id="questList"></div>
+        </article>
+      </div>
+    </div>
+
+    <article class="dash-panel">
+      <h2>Recent activity</h2>
+      <p>Pack rips, coin claims, city merges, and daily points on this device.</p>
+      <div id="historyList"></div>
+      <p class="dash-empty" id="historyEmpty" hidden>No activity yet. Your first pack rip will appear here.</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <img src="img/logo-m-tile-a-512-v2.png" width="40" height="40" alt="">
+    <div><strong>MergeCoin Nations</strong><span>Rip · Merge · Conquer</span></div>
+  </div>
+  <nav aria-label="Footer">
+    <a href="./">Play</a><a href="about">About</a><a href="terms">Terms</a><a href="privacy">Privacy</a><a href="disclaimer">Disclaimer</a>
+  </nav>
+  <p>Fan-made testnet game. Coin names belong to respective projects. Nothing here is financial advice.</p>
+</footer>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+<nav class="bottom-nav" aria-label="Game navigation">
+  <a href="./#packs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1 18H7L6 3z"/><path d="M6 8h12"/></svg>Packs</a>
+  <a href="./#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16"/></svg>Cards</a>
+  <a href="./#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
+  <a href="dashboard" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>Profile</a>
+</nav>
+<script src="js/dashboard-v1.js"></script>
+</body>
+</html>
