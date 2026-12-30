@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://mergecoin.games/img/og-real-v3.png">
 <link rel="icon" href="img/logo-m-tile-a-512-v2.png">
-<link rel="stylesheet" href="css/style-v6.css">
+<link rel="stylesheet" href="css/style-v7.css">
 </head>
 <body>
 <header class="topbar">
@@ -22,7 +22,7 @@
     <span>MergeCoin<em>Nations</em></span>
   </a>
   <div class="top-actions">
-    <span class="points" id="pointsBadge">1,000 pts</span>
+    <span class="level-badge" id="levelBadge">LV 1</span><span class="points" id="pointsBadge">1,000 pts</span>
     <button class="connect" id="connectBtn" type="button">Connect</button>
   </div>
 </header>
@@ -30,11 +30,11 @@
 <main>
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> Ink Sepolia testnet · Hookit top 20</p>
+      <p class="season-badge"><i></i> Season 01 · Ink Sepolia testnet</p>
       <h1>Rip a pack.<br>Merge a nation.<br><span>Conquer Ink.</span></h1>
       <p class="lede">Twenty leading Hookit coins become twenty nations. Open a pack, reveal five cards, merge duplicates, and mint NATION tokens on Ink Sepolia.</p>
       <div class="hero-cta">
-        <a class="primary" href="#packs">Play now</a>
+        <a class="primary" href="#packs">▶ Play now</a>
         <a class="ghost" href="#nations">View nations</a>
       </div>
 
@@ -44,7 +44,7 @@
         <div><strong>763373</strong><span>chain ID</span></div>
       </div>
     </div>
-    <figure class="hero-art">
+    <figure class="hero-art"><span class="float-chip chip-a">5 cards</span><span class="float-chip chip-b">Merge ×3 = City</span><span class="float-chip chip-c">Mint NATION onchain</span>
       <img class="hero-pack-real" src="img/pack-real-v3.jpg" width="1024" height="1536" alt="Realistic sealed MergeCoin Nations foil pack"><img class="hero-card-real" src="img/card-back-real-v3.jpg" width="1024" height="1536" alt="Realistic holographic MergeCoin Nations card back">
       <figcaption>Sealed foil pack · Holographic nation cards</figcaption>
     </figure>
@@ -63,6 +63,12 @@
         </div>
         <p class="wallet-note" id="walletNote">One deploy per player. Every claim after deploy mints NATION straight to your wallet.</p>
       </div>
+  </section>
+
+  <div class="ticker" aria-label="Nation rankings ticker"><div class="ticker-track" id="tickerTrack"></div></div>
+  <section class="quest-bar" aria-label="Daily quests">
+    <h3>Daily quests</h3><p>Finish quests, stack points, rip more packs.</p>
+    <div class="quests" id="questList"></div>
   </section>
 
   <section class="section" id="packs">
@@ -146,6 +152,13 @@
   </nav>
   <p>Fan-made testnet game. Coin names belong to respective projects. Nothing here is financial advice.</p>
 </footer>
-<script src="js/app-v6.js"></script>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+<nav class="bottom-nav" aria-label="Game navigation">
+  <a href="#packs" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1 18H7L6 3z"/><path d="M6 8h12"/></svg>Packs</a>
+  <a href="#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16"/></svg>Cards</a>
+  <a href="#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
+  <a href="#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>Cities</a>
+</nav>
+<script src="js/app-v7.js"></script>
 </body>
 </html>
