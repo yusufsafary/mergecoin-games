@@ -1,6 +1,6 @@
-# MergeCoin Nations
+# Hookspace
 
-Testnet pack game at https://mergecoin.games
+Testnet pack game at https://hookspace.fun
 
 - Registered Hookit ecosystem coins become nations: top 20 Hookit coins plus MergeCoin, one equal registered coin.
 - Rip a pack, reveal five coin cards. Card art uses each coin logo.
@@ -9,4 +9,4 @@ Testnet pack game at https://mergecoin.games
 - Connect a wallet on Ink Sepolia, chain ID 763373, optional for play.
 - Pack tiers: Gallery violet, Nation cyan, Empire gold.
 - Points and testnet coin balances have no cash value. Mainnet version would buy real coins from Hookit pools.
-- MergeCoin Wallet browser extension (Chrome, Brave, Edge, testnet only): https://mergecoin.games/downloads/mergecoin-wallet-extension.zip — unzip, open chrome://extensions, Developer mode, Load unpacked.
+- Hookspace Wallet browser extension (Chrome, Brave, Edge, testnet only): https://hookspace.fun/downloads/mergecoin-wallet-extension.zip — unzip, open chrome://extensions, Developer mode, Load unpacked.
