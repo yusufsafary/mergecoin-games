@@ -5,3 +5,5 @@ Open https://hookspace.fun, claim daily points, rip a pack, reveal five register
 Hookspace Wallet extension download: https://hookspace.fun/downloads/mergecoin-wallet-extension.zip (unzip, chrome://extensions, Developer mode, Load unpacked; Ink Sepolia testnet only, not yet on Chrome Web Store).
 
 Hookspace Nations NFT WL: https://hookspace.fun/wl — follow, like, repost, comment Ink wallet on pinned post on X.
+
+GTD registry: connect wallet and sign message on hookspace.fun. WL submit at https://hookspace.fun/wl . GTD eligibility requires real Ink Sepolia activity. Registry API counts: https://hookspace-api.houseartbase.workers.dev/state
