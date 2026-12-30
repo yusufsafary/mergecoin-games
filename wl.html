@@ -82,7 +82,7 @@
 (function(){
 var checks=[].slice.call(document.querySelectorAll('.wl-check'));
 var bar=document.getElementById('wlBar'),label=document.getElementById('wlLabel');
-function sync(){var n=checks.filter(function(c){return c.checked}).length;bar.style.width=(n*25)+'%';label.textContent=n+' of 4 steps done'+(n===4?' — ready. Comment your wallet on pinned post.':'');}
+function sync(){var n=checks.filter(function(c){return c.checked}).length;bar.style.width=(n*25)+'%';label.textContent=n+' of 4 steps done'+(n===4?'. Ready. Comment your wallet on pinned post.':'');}
 checks.forEach(function(c){c.addEventListener('change',sync)});sync();
 var wallet=document.getElementById('wlWallet'),preview=document.getElementById('wlPreview'),toast=document.getElementById('wlToast'),form=document.getElementById('wl-form');
 function valid(w){return /^0x[0-9a-fA-F]{40}$/.test(w);}
