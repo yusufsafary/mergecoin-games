@@ -7,3 +7,4 @@ Hookspace Wallet extension download: https://hookspace.fun/downloads/mergecoin-w
 Hookspace Nations NFT WL: https://hookspace.fun/wl — follow, like, repost, comment Ink wallet on pinned post on X.
 
 GTD registry: connect wallet and sign message on hookspace.fun. WL submit at https://hookspace.fun/wl . GTD eligibility requires real Ink Sepolia activity. Registry API counts: https://hookspace-api.houseartbase.workers.dev/state
+- Testnet feedback form (rating + message, wallet optional): https://hookspace.fun/#feedback
