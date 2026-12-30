@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://mergecoin.games/img/og-v10.png">
 <link rel="icon" href="img/logo-m-tile-a-512-v2.png">
-<link rel="stylesheet" href="css/style-v10.css">
+<link rel="stylesheet" href="css/style-v11.css">
 </head>
 <body>
 <header class="topbar">
@@ -41,7 +41,7 @@
       <div class="stats">
         <div><strong>20</strong><span>nations</span></div>
         <div><strong>5</strong><span>cards / pack</span></div>
-        <div><strong>763373</strong><span>chain ID</span></div>
+        <div><strong>×3</strong><span>merge = City</span></div>
       </div>
     </div>
     <figure class="hero-art"><span class="float-chip chip-a">5 cards</span><span class="float-chip chip-b">Merge ×3 = City</span><span class="float-chip chip-c">Mint NATION onchain</span>
@@ -61,7 +61,7 @@
           <button class="ghost" id="addTokenBtn" type="button" disabled>Add NATION to wallet</button>
           <a class="ghost" href="https://www.alchemy.com/faucets/ink-sepolia" target="_blank" rel="noopener">Free test ETH</a>
         </div>
-        <p class="wallet-note" id="walletNote">One deploy per player. Every claim after deploy mints NATION straight to your wallet.</p>
+        <p class="wallet-note" id="walletNote">Cards claim instantly. NATION mints onchain when you connect a wallet and deploy Nation Token once.</p>
       </div>
   </section>
 
@@ -75,7 +75,7 @@
     <div class="section-head">
       <p class="eyebrow">Packs</p>
       <h2>Choose your pack</h2>
-      <p>Free points open packs. Wallet claim mints real NATION tokens on Ink Sepolia testnet.</p>
+      <p>Free points open packs. Claim cards instantly, mint NATION on Ink Sepolia when ready.</p>
     </div>
     <div class="pack-grid" id="packGrid"></div>
   </section>
@@ -92,7 +92,7 @@
         <strong id="claimTotal">0 testnet tokens</strong>
         <span id="claimHint">Reveal every card, then claim.</span>
       </div>
-      <button class="primary" id="claimBtn" type="button" disabled>Claim tokens</button>
+      <div class="claim-actions"><button class="ghost" id="mintBtn" type="button" hidden>Mint onchain</button><button class="primary" id="claimBtn" type="button" disabled>Claim cards + NATION</button></div>
     </div>
     <p class="tx-note" id="txNote" role="status"></p>
   </section>
@@ -109,6 +109,7 @@
       <div><span>Cities</span><strong id="citiesOwned">0</strong></div>
       <div><span>Empire power</span><strong id="empirePower">0</strong></div>
     </div>
+    <div class="collection-tools"><select id="collectionSort" aria-label="Sort collection"><option value="power">Sort: power</option><option value="count">Sort: most cards</option><option value="rank">Sort: nation rank</option></select></div>
     <div class="collection-grid" id="collectionGrid"></div>
     <p class="empty" id="collectionEmpty">No cards yet. Open a Gallery Pack to begin.</p>
   </section>
@@ -118,6 +119,14 @@
       <p class="eyebrow">Season board</p>
       <h2>Twenty nations, one map</h2>
       <p>Rank and FDV snapshot from Hookit, 30 Dec 2026 02:36 UTC. Power follows rank.</p>
+    </div>
+    <div class="nation-tools" role="group" aria-label="Filter nations">
+      <button class="filter-chip active" type="button" data-filter="all">All 20</button>
+      <button class="filter-chip" type="button" data-filter="Legendary">Legendary</button>
+      <button class="filter-chip" type="button" data-filter="Epic">Epic</button>
+      <button class="filter-chip" type="button" data-filter="Rare">Rare</button>
+      <button class="filter-chip" type="button" data-filter="Common">Common</button>
+      <input class="nation-search" id="nationSearch" type="search" placeholder="Search nation or coin" aria-label="Search nation or coin">
     </div>
     <div class="nation-grid" id="nationGrid"></div>
   </section>
@@ -130,7 +139,7 @@
     <div class="steps">
       <article><span>01</span><h3>Open</h3><p>Pick a pack and reveal five nation cards.</p></article>
       <article><span>02</span><h3>Merge</h3><p>Three matching cards become one City with extra power.</p></article>
-      <article><span>03</span><h3>Claim</h3><p>Connect a wallet, deploy Nation Token once, then mint each pack reward directly to your wallet.</p></article>
+      <article><span>03</span><h3>Claim</h3><p>Claim cards instantly, no wallet needed. Connect later and mint your NATION balance on Ink Sepolia.</p></article>
     </div>
     <div class="faucet">
       <div>
@@ -174,8 +183,8 @@
   <a href="#packs" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1 18H7L6 3z"/><path d="M6 8h12"/></svg>Packs</a>
   <a href="#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16"/></svg>Cards</a>
   <a href="#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
-  <a href="#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>Cities</a>
+  <a href="#collection" data-nav="cities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>Cities</a>
 </nav>
-<script src="js/app-v9.js"></script>
+<script src="js/app-v10.js"></script>
 </body>
 </html>
