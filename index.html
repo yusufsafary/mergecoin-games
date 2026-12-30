@@ -13,12 +13,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v21.png">
-<link rel="stylesheet" href="css/style-v23.css">
+<link rel="stylesheet" href="css/style-v24.css">
 </head>
 <body>
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
   <a class="brand" href="./" aria-label="hookspace home"><img class="brand-wordmark" src="img/logo-hookspace-wordmark-v21.png" width="2018" height="520" alt="hookspace"></a>
-  <nav class="top-nav" aria-label="Game sections"><a href="#packs" class="active">Packs</a><a href="#collection">Cards</a><a href="#nations">Nations</a><a href="dashboard">Profile</a></nav>
+  <nav class="top-nav" aria-label="Game sections"><a href="#packs" class="active">Packs</a><a href="#collection">Cards</a><a href="#nations">Nations</a><a href="#nft">NFT</a><a href="dashboard">Profile</a></nav>
   <div class="top-actions">
     <span class="level-badge" id="levelBadge">LV 1</span><span class="points" id="pointsBadge">1,000 pts</span>
     <button class="connect" id="connectBtn" type="button">Connect</button>
@@ -126,6 +126,40 @@
       <input class="nation-search" id="nationSearch" type="search" placeholder="Search nation or coin" aria-label="Search nation or coin">
     </div>
     <div class="nation-grid" id="nationGrid"></div>
+  </section>
+
+  <section class="section nft-section" id="nft">
+    <div class="section-head">
+      <p class="eyebrow">Hookspace Nations NFT</p>
+      <h2>Nations, floating in orbit</h2>
+      <p>Original 3D nation emblems. No plaque, no borrowed coin logos. Whitelist opens on X.</p>
+    </div>
+    <div class="nft-grid">
+      <figure class="nft-card">
+        <video src="media/nft-aurion-v24.mp4" poster="img/nft-aurion-v24.webp" width="720" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Aurion 3D nation emblem floating"></video>
+        <figcaption><strong>Aurion</strong><span>Legendary</span></figcaption>
+      </figure>
+      <figure class="nft-card">
+        <video src="media/nft-veskar-v24.mp4" poster="img/nft-veskar-v24.webp" width="720" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Veskar 3D nation emblem floating"></video>
+        <figcaption><strong>Veskar</strong><span>Epic</span></figcaption>
+      </figure>
+      <figure class="nft-card">
+        <video src="media/nft-lunara-v24.mp4" poster="img/nft-lunara-v24.webp" width="720" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Lunara 3D nation emblem floating"></video>
+        <figcaption><strong>Lunara</strong><span>Rare</span></figcaption>
+      </figure>
+    </div>
+    <div class="wl-box">
+      <div class="wl-copy">
+        <h3>Join whitelist</h3>
+        <ol class="wl-steps">
+          <li><span>1</span>Like pinned post on X</li>
+          <li><span>2</span>Repost pinned post</li>
+          <li><span>3</span>Comment your Ink wallet</li>
+        </ol>
+      </div>
+      <!-- TODO Yusup: swap href with pinned X post URL once posted -->
+      <a class="primary wl-btn" href="https://x.com/intent/post?text=Hookspace%20Nations%20WL%20%F0%9F%AA%90%0AInk%20wallet%3A%20" target="_blank" rel="noopener">Join WL on X</a>
+    </div>
   </section>
 
   <section class="section how">
