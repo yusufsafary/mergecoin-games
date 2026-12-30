@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MergeCoin Nations | Rip a Pack. Merge a Nation.</title>
+<meta name="description" content="Open Gallery Packs, collect nation cards from Hookit top 20 coins, merge duplicates, and claim testnet tokens on Ink Sepolia.">
+<meta property="og:title" content="MergeCoin Nations">
+<meta property="og:description" content="Rip a pack. Merge a nation. Conquer Ink.">
+<meta property="og:image" content="https://mergecoin.games/img/gallery-pack.png">
+<link rel="icon" href="img/logo-collage-3d.png">
+<link rel="stylesheet" href="css/style-v1.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="MergeCoin Nations home">
+    <img src="img/logo-collage-3d.png" width="44" height="44" alt="">
+    <span>MergeCoin<em>Nations</em></span>
+  </a>
+  <div class="top-actions">
+    <span class="points" id="pointsBadge">1,000 pts</span>
+    <button class="connect" id="connectBtn" type="button">Connect</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Ink Sepolia testnet · Hookit top 20</p>
+      <h1>Rip a pack.<br>Merge a nation.<br><span>Conquer Ink.</span></h1>
+      <p class="lede">Twenty leading Hookit coins become twenty nations. Open a Gallery Pack, reveal five nation cards, merge duplicates into cities, and claim testnet tokens.</p>
+      <div class="hero-cta">
+        <a class="primary" href="#packs">Open a pack</a>
+        <a class="ghost" href="#nations">View nations</a>
+      </div>
+      <div class="stats">
+        <div><strong>20</strong><span>nations</span></div>
+        <div><strong>5</strong><span>cards / pack</span></div>
+        <div><strong>763373</strong><span>chain ID</span></div>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="img/gallery-pack.png" alt="MergeCoin Gallery Pack with Collage mark">
+      <figcaption>Gallery Pack · Collage × Ink</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="packs">
+    <div class="section-head">
+      <p class="eyebrow">Packs</p>
+      <h2>Choose your pack</h2>
+      <p>Testnet points only. No real money, no mainnet tokens.</p>
+    </div>
+    <div class="pack-grid" id="packGrid"></div>
+  </section>
+
+  <section class="section reveal-section" id="revealSection" hidden>
+    <div class="section-head">
+      <p class="eyebrow">Pack reveal</p>
+      <h2 id="revealTitle">Your nation cards</h2>
+      <p id="revealMeta">Tap each card to reveal.</p>
+    </div>
+    <div class="reveal-grid" id="revealGrid"></div>
+    <div class="claim-bar">
+      <div>
+        <strong id="claimTotal">0 testnet tokens</strong>
+        <span id="claimHint">Reveal every card, then claim.</span>
+      </div>
+      <button class="primary" id="claimBtn" type="button" disabled>Claim tokens</button>
+    </div>
+    <p class="tx-note" id="txNote" role="status"></p>
+  </section>
+
+  <section class="section" id="collection">
+    <div class="section-head">
+      <p class="eyebrow">Collection</p>
+      <h2>Your cities and cards</h2>
+      <p>Merge three matching cards into one City. Cities add power and points.</p>
+    </div>
+    <div class="wallet-summary">
+      <div><span>Token balance</span><strong id="tokenBalance">0</strong></div>
+      <div><span>Cards owned</span><strong id="cardsOwned">0</strong></div>
+      <div><span>Cities</span><strong id="citiesOwned">0</strong></div>
+      <div><span>Empire power</span><strong id="empirePower">0</strong></div>
+    </div>
+    <div class="collection-grid" id="collectionGrid"></div>
+    <p class="empty" id="collectionEmpty">No cards yet. Open a Gallery Pack to begin.</p>
+  </section>
+
+  <section class="section" id="nations">
+    <div class="section-head">
+      <p class="eyebrow">Season board</p>
+      <h2>Twenty nations, one map</h2>
+      <p>Rank and FDV snapshot from Hookit, 30 Dec 2026 02:36 UTC. Power follows rank.</p>
+    </div>
+    <div class="nation-grid" id="nationGrid"></div>
+  </section>
+
+  <section class="section how">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Simple as a pack rip</h2>
+    </div>
+    <div class="steps">
+      <article><span>01</span><h3>Open</h3><p>Pick a pack and reveal five nation cards.</p></article>
+      <article><span>02</span><h3>Merge</h3><p>Three matching cards become one City with extra power.</p></article>
+      <article><span>03</span><h3>Claim</h3><p>Claim testnet tokens to your game balance. Connect a wallet to record a claim receipt on Ink Sepolia.</p></article>
+    </div>
+    <div class="faucet">
+      <div>
+        <h3>Need Ink Sepolia ETH?</h3>
+        <p>Gas is only needed for an onchain claim receipt. Game play stays free with testnet points.</p>
+      </div>
+      <a class="ghost dark" href="https://faucet.quicknode.com/ink/sepolia" target="_blank" rel="noopener">Get test ETH</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <img src="img/logo-collage-3d.png" width="40" height="40" alt="">
+    <div><strong>MergeCoin Nations</strong><span>Collage × Ink · Testnet season</span></div>
+  </div>
+  <nav aria-label="Footer">
+    <a href="about">About</a><a href="terms">Terms</a><a href="privacy">Privacy</a><a href="disclaimer">Disclaimer</a>
+  </nav>
+  <p>Fan-made testnet game. Coin names belong to respective projects. Nothing here is financial advice.</p>
+</footer>
+<script src="js/app-v1.js"></script>
+</body>
+</html>
