@@ -1,0 +1,10 @@
+# MergeCoin Nations
+
+Testnet pack game at https://mergecoin.games
+
+- Hookit top 20 coins become twenty nations.
+- Gallery Pack reveals five nation cards.
+- Merge three matching cards into one City.
+- Claim testnet tokens to game balance.
+- Optional wallet receipt on Ink Sepolia, chain ID 763373.
+- Points and testnet tokens have no cash value.
