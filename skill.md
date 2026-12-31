@@ -4,9 +4,9 @@ Open https://hookspace.fun, claim daily points, rip a pack, reveal five register
 
 Hookspace Wallet extension download: https://hookspace.fun/downloads/mergecoin-wallet-extension.zip (unzip, chrome://extensions, Developer mode, Load unpacked; Ink Sepolia testnet only, not yet on Chrome Web Store).
 
-Hookspace Nations NFT WL: https://hookspace.fun/wl: follow, like, repost, comment Ink wallet on pinned post on X.
+Hookspace Nations NFT supply 999, allocation GTD 300, WL 500, $HKS holders 199. WL: https://hookspace.fun/wl: follow, like, repost, comment Ink wallet on pinned post on X.
 
 GTD registry: connect wallet and sign message on hookspace.fun. WL submit at https://hookspace.fun/wl . GTD eligibility requires real Ink Sepolia activity. Registry API counts: https://hookspace-api.houseartbase.workers.dev/state
 - Testnet feedback form (rating + message, wallet optional): https://hookspace.fun/#feedback
-- Hookspace roadmap: https://hookspace.fun/roadmap: testnet live, mainnet migration, $HKS token launch on Hookit 31 Dec 2026 14:00 UTC, snapshot $HKS holders + GTD + WL, Nations NFT mint on OpenSea 31 Dec 2026 16:00 UTC, collaborations and partnerships.
+- Hookspace roadmap: https://hookspace.fun/roadmap: testnet live, mainnet migration, $HKS token launch on Hookit 31 Dec 2026 14:00 UTC, snapshot $HKS holders + GTD + WL, Nations NFT supply 999 (GTD 300, WL 500, $HKS holders 199) mint on OpenSea 31 Dec 2026 16:00 UTC, collaborations and partnerships.
 - Daily quests with claimable point rewards, daily chest, streak, Season 01 challenge (Bronze to Gold), and special reward chests on home and dashboard. Rewards pay testnet points only, no cash value.
