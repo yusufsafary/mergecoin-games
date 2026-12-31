@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v37.webp">
-<link rel="stylesheet" href="css/style-v40.css">
+<link rel="stylesheet" href="css/style-v41.css">
 </head>
 <body>
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
@@ -74,7 +74,7 @@
         <div class="wallet-row"><span class="live-dot"></span><strong id="chainStatus">Checking Ink Sepolia…</strong><span id="blockStatus"></span></div>
         <div class="wallet-grid">
           <div><span>Wallet</span><strong id="walletStatus">Not connected</strong></div>
-          <div><span>Test ETH</span><strong id="ethBalance">—</strong></div>
+          <div><span>Test ETH</span><strong id="ethBalance">0</strong></div>
           <div><span>Coin balances</span><strong id="contractStatus">0 coins</strong></div>
         </div>
         <div class="wallet-actions">
@@ -87,9 +87,24 @@
   </section>
 
   <div class="ticker" aria-label="Nation rankings ticker"><div class="ticker-track" id="tickerTrack"></div></div>
-  <section class="quest-bar" aria-label="Daily quests">
-    <h3>Daily quests</h3><p>Finish quests, stack points, rip more packs.</p>
+  <section class="quest-bar" id="quests" aria-label="Daily quests, special rewards, and Season 01 challenge">
+    <div class="quest-head">
+      <div><p class="eyebrow">Missions</p><h3>Daily quests</h3><p>Finish quests, claim point rewards, rip more packs. Points only, testnet.</p></div>
+      <div class="quest-pills"><span class="quest-pill" data-streak>🔥 0 day streak</span><span class="quest-pill" data-quest-reset>Resets 00:00 UTC</span></div>
+    </div>
     <div class="quests" id="questList"></div>
+    <div class="quest-two">
+      <article class="quest-panel season-panel">
+        <div class="quest-panel-head"><div><p class="eyebrow">Seasonal challenge</p><h3>Season 01 challenge</h3></div><span class="quest-pill gold" data-season-tier>Season 01 · Unranked</span></div>
+        <p class="quest-panel-sub">Five season goals. Claim each reward once, climb Bronze to Gold before mainnet.</p>
+        <div class="quests" id="seasonList"></div>
+      </article>
+      <article class="quest-panel special-panel">
+        <div class="quest-panel-head"><div><p class="eyebrow">Special rewards</p><h3>Reward chests</h3></div><span class="quest-pill lime">Points only</span></div>
+        <p class="quest-panel-sub">Milestone chests for empire power and nation hunting. Each chest opens once.</p>
+        <div class="quests" id="specialList"></div>
+      </article>
+    </div>
   </section>
 
   <section class="section" id="packs">
@@ -249,6 +264,6 @@
   <a href="#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
   <a href="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>Profile</a>
 </nav>
-<script src="js/hookspace-register-v2.js"></script><script src="js/app-v19.js"></script><script src="js/feedback-v2.js"></script>
+<script src="js/hookspace-register-v2.js"></script><script src="js/quests-v1.js"></script><script src="js/app-v20.js"></script><script src="js/feedback-v2.js"></script>
 <script src="js/polish-v3.js" defer></script></body>
 </html>
