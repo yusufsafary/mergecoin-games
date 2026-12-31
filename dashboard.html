@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v37.webp">
-<link rel="stylesheet" href="css/style-v40.css">
+<link rel="stylesheet" href="css/style-v41.css">
 </head>
 <body class="dash-page">
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
@@ -67,7 +67,7 @@
     <div class="dash-stat tint-gold"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4.5 13.5H11L9.8 22 19 10h-6.5z"/></svg></span><div><span class="dash-stat-label">Power</span><strong id="statPower">0</strong><small>level driver</small></div></div>
     <div class="dash-stat tint-violet"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.2 18H7.2L6 3z"/><path d="M6 8h12"/></svg></span><div><span class="dash-stat-label">Packs</span><strong id="statPacks">0</strong><small>season</small></div></div>
     <div class="dash-stat tint-lime"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8S14.4 18.3 12 20.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></span><div><span class="dash-stat-label">Nations</span><strong id="statNations">0 / 21</strong><small>registry</small></div></div>
-    <div class="dash-stat tint-cyan"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l6.5 9.2L12 15 5.5 11.2zM12 17.2l6.5-3.8L12 22l-6.5-8.6z" opacity=".92"/></svg></span><div><span class="dash-stat-label">Test ETH</span><strong id="statEth">—</strong><small>Ink Sepolia</small></div></div>
+    <div class="dash-stat tint-cyan"><span class="dash-stat-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l6.5 9.2L12 15 5.5 11.2zM12 17.2l6.5-3.8L12 22l-6.5-8.6z" opacity=".92"/></svg></span><div><span class="dash-stat-label">Test ETH</span><strong id="statEth">0</strong><small>Ink Sepolia</small></div></div>
   </section>
 
   <div class="dash-two">
@@ -97,12 +97,31 @@
       <article class="dash-panel">
         <header class="dash-panel-head">
           <div><p class="dash-kicker">Missions</p><h2>Daily quests</h2></div>
-          <span class="dash-panel-pill gold">+500 pts daily</span>
+          <span class="dash-panel-pill gold" data-streak>🔥 0 day streak</span>
         </header>
-        <p class="dash-panel-sub">Finish quests, stack points, rip more packs.</p>
+        <p class="dash-panel-sub">Finish quests, claim point rewards, rip more packs. <span data-quest-reset>Resets 00:00 UTC</span></p>
         <div class="quests" id="questList"></div>
       </article>
     </div>
+  </div>
+
+  <div class="dash-two quest-dash-two">
+    <article class="dash-panel">
+      <header class="dash-panel-head">
+        <div><p class="dash-kicker">Seasonal challenge</p><h2>Season 01 challenge</h2></div>
+        <span class="dash-panel-pill gold" data-season-tier>Season 01 · Unranked</span>
+      </header>
+      <p class="dash-panel-sub">Five season goals, Bronze to Gold before mainnet. Rewards pay points only.</p>
+      <div class="quests" id="seasonList"></div>
+    </article>
+    <article class="dash-panel">
+      <header class="dash-panel-head">
+        <div><p class="dash-kicker">Special rewards</p><h2>Reward chests</h2></div>
+        <span class="dash-panel-pill">Points only</span>
+      </header>
+      <p class="dash-panel-sub">Milestone chests for empire power and nation hunting. Each chest opens once.</p>
+      <div class="quests" id="specialList"></div>
+    </article>
   </div>
 
   <article class="dash-panel dash-activity">
@@ -133,6 +152,6 @@
   <a href="./#nations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Nations</a>
   <a href="dashboard" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>Profile</a>
 </nav>
-<script src="js/dashboard-v5.js"></script>
+<script src="js/quests-v1.js"></script><script src="js/dashboard-v6.js"></script>
 <script src="js/polish-v3.js" defer></script></body>
 </html>
