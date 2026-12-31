@@ -4,7 +4,7 @@ Open https://hookspace.fun, claim daily points, rip a pack, reveal five register
 
 Hookspace Wallet extension download: https://hookspace.fun/downloads/mergecoin-wallet-extension.zip (unzip, chrome://extensions, Developer mode, Load unpacked; Ink Sepolia testnet only, not yet on Chrome Web Store).
 
-Hookspace Nations NFT supply 999, allocation GTD 250, Team GTD 50, WL 599 FCFS, $HKS holders 100. Mint free (0 ETH, gas only), max 1 per wallet. GTD mint 31 Dec 2026 12:00-13:00 UTC. WL FCFS opens 13:00 UTC, first come first served. WL: https://hookspace.fun/wl: follow, like, repost, comment Ink wallet on pinned post on X.
+Hookspace Nations NFT supply 999, allocation GTD 250, Team GTD 50, WL 599 FCFS, $HKS holders 100. Mint free (0 ETH, gas only), max 1 per wallet. GTD mint 31 Dec 2026 12:00-13:00 UTC. WL FCFS and holder mint open 13:00 UTC, first come first served. Holder GTD allocation 100 spots, 1 each, minimum hold 100,000 $HKS. Snapshot after $HKS launch at 12:30 UTC and before 13:00 UTC picks top 100 holders meeting minimum. WL: https://hookspace.fun/wl: follow, like, repost, comment Ink wallet on pinned post on X.
 
 GTD registry: connect wallet and sign message on hookspace.fun. WL submit at https://hookspace.fun/wl . GTD eligibility requires real Ink Sepolia activity. Registry API counts: https://hookspace-api.houseartbase.workers.dev/state
 - Testnet feedback form (rating + message, wallet optional): https://hookspace.fun/#feedback
