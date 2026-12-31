@@ -3710,3 +3710,9 @@ body.intro-mode main{transform:none!important;animation:none!important}
  .front-page .nft-thumb figcaption span{font-size:.4rem}
  .front-page .nft-allocation span{font-size:.46rem;letter-spacing:0}
 }
+
+@media(max-width:420px){
+ .front-page .nft-thumb figcaption{grid-template-columns:minmax(0,1fr);grid-template-areas:"idx" "name" "rarity";row-gap:2px}
+ .front-page .nft-thumb figcaption span{justify-self:start}
+ .front-page .nft-allocation span{font-size:.42rem}
+}
