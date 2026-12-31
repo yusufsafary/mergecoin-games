@@ -13,9 +13,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookspace.fun/img/og-hookspace-v21.png">
 <link rel="icon" href="img/logo-hookspace-icon-v37.webp">
-<link rel="stylesheet" href="css/style-v53.css">
+<link rel="stylesheet" href="css/style-v54.css">
 </head>
-<body class="intro-mode">
+<body class="intro-mode front-page">
 <header class="topbar"><div class="topbar-in"><div class="topbar-row">
   <a class="brand" href="./" aria-label="hookspace home"><img class="brand-wordmark" src="img/logo-hookspace-wordmark-v37.webp" width="640" height="165" alt="hookspace"></a>
   <nav class="top-nav" aria-label="Game sections"><a href="#packs" class="active">Packs</a><a href="#collection">Cards</a><a href="#nations">Nations</a><a href="#nft">NFT</a><a href="roadmap">Roadmap</a><a href="dashboard">Profile</a></nav>
@@ -66,6 +66,7 @@
   </section>
 
   
+  <nav class="front-jump" aria-label="Front page sections"><a href="#nft">NFT</a><a href="#quests">Quests</a><a href="#packs">Packs</a><a href="#collection">Cards</a><a href="#nations">Nations</a><a href="#feedback">Feedback</a></nav>
   <section class="hero">
     <div class="hero-copy">
       <p class="season-badge"><i></i> Season 01 · Ink Sepolia testnet</p>
@@ -132,7 +133,7 @@
       <div><p class="eyebrow">Missions</p><h3>Daily quests</h3><p>Finish quests, claim point rewards, rip more packs. Points only, testnet.</p></div>
       <div class="quest-pills"><span class="quest-pill" data-streak>🔥 0 day streak</span><span class="quest-pill" data-quest-reset>Resets 00:00 UTC</span></div>
     </div>
-    <div class="quests" id="questList"></div>
+    <div class="quest-scroll"><div class="quest-panel daily-panel"><div class="quest-panel-head"><div><p class="eyebrow">Daily</p><h3>Today</h3></div></div><div class="quests" id="questList"></div></div>
     <div class="quest-two">
       <article class="quest-panel season-panel">
         <div class="quest-panel-head"><div><p class="eyebrow">Seasonal challenge</p><h3>Season 01 challenge</h3></div><span class="quest-pill gold" data-season-tier>Season 01 · Unranked</span></div>
@@ -144,7 +145,7 @@
         <p class="quest-panel-sub">Milestone chests for empire power and nation hunting. Each chest opens once.</p>
         <div class="quests" id="specialList"></div>
       </article>
-    </div>
+    </div></div>
   </section>
 
   <section class="section" id="packs">
